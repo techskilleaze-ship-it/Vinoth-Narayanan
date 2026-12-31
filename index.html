@@ -175,6 +175,16 @@ nav.scrolled{background:rgba(20,17,15,.82);backdrop-filter:blur(14px);padding:14
 .ach-item h4{font-weight:400;font-size:1.2rem;margin-bottom:4px}
 .ach-item p{color:var(--muted);font-size:.95rem}
 
+/* Featured win */
+.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;margin-bottom:40px}
+.cert{border-radius:var(--radius);overflow:hidden;border:1px solid var(--gold);box-shadow:0 30px 60px -25px rgba(0,0,0,.7);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.cert:hover{transform:scale(1.02)}
+.cert img{width:100%;display:block}
+.feature h3{font-size:clamp(2rem,4vw,2.9rem);margin:10px 0 16px}
+.feature h3 em{color:var(--gold)}
+.feat-line{color:var(--muted);margin-bottom:24px}
+@media (max-width:900px){.feature{grid-template-columns:1fr;gap:30px}}
+
 /* Education & languages */
 .edu-list{display:grid;gap:26px}
 .edu{border-left:2px solid var(--ember);padding-left:22px;transition:border-color .4s,padding .4s}
@@ -261,7 +271,7 @@ footer{padding:40px 0;text-align:center;font-family:"Helvetica Neue",Arial,sans-
       <div class="hero-meta">
         <div><strong>18+</strong>Years in kitchens</div>
         <div><strong>Kuwait · India</strong>Where I've cooked</div>
-        <div><strong>Bronze</strong>HORECA Kuwait 2025</div>
+        <div><strong>1st Place</strong>Alshaya Middle East 2026</div>
       </div>
     </div>
     <div class="hero-photo">
@@ -419,6 +429,15 @@ footer{padding:40px 0;text-align:center;font-family:"Helvetica Neue",Arial,sans-
   <div class="wrap">
     <span class="eyebrow reveal">Recognition</span>
     <h2 class="reveal">Awards & <em>achievements</em></h2>
+    <div class="feature reveal">
+      <figure class="cert"><img src="images/img19.jpg" alt="Certificate of Achievement, Alshaya Culinary Excellence Competition, Winner" loading="lazy"></figure>
+      <div>
+        <span class="eyebrow">Latest win</span>
+        <h3>First Place <em>· Middle East</em></h3>
+        <p class="feat-line">Alshaya Culinary Excellence Competition, 2026. Awarded the Winner certificate for culinary execution across the Middle East region.</p>
+        <div class="chips"><span class="chip">Alshaya Group</span><span class="chip">Culinary Excellence</span><span class="chip">October 2026</span></div>
+      </div>
+    </div>
     <div class="ach reveal">
       <div class="ach-grid">
         <div class="ach-item"><div class="medal">★</div><div><h4>Bronze Medal · Mystery Basket</h4><p>HORECA Kuwait 2025, recognized for competitive culinary execution.</p></div></div>
